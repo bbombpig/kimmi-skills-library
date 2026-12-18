@@ -13,17 +13,18 @@ a payment link.
 
 ## Creator problem
 
-Travel creators post deals and "things to do" lists from headline prices.
-A search result's "from" price is rarely the price for your package on your
-date — post it unchecked and your audience finds a different number at
-checkout. Checking every option by hand across tabs is the slow part.
+Travel creators post deals from headline prices without naming the package.
+A "from" price usually belongs to the smallest package (e.g. one-way, no
+extras) — post it as if it were the full experience and your audience finds
+a different number at checkout. The fix is a package-labelled price ladder
+for the exact date, not a headline-vs-bigger-package comparison.
 
 ## Exact prompt to copy
 
 > Muse, use the Klook MCP: find Instagrammable attractions in Hong Kong for
 > this weekend (19–20 Dec), prices in HKD. Shortlist the best 5 for filming,
 > then open the top pick and check the actual package price and availability
-> for Sunday 20 Dec. Show me the headline price vs the date-checked price.
+> for Sunday 20 Dec. Show me which package each price belongs to, checked for that date.
 > Don't book anything — I approve before any order or payment.
 
 Swap city, dates, currency and vibe (food, night, family, budget) to reuse.
@@ -39,7 +40,9 @@ Swap city, dates, currency and vibe (food, night, family, budget) to reuse.
 3. Open the top pick: `get_play_info` for package overview/crowd/weather
    notes, then `ttd_get_booking_options` — first packages, then the chosen
    package + exact date for timeslots and per-person prices.
-4. Report headline "from" price vs package/date price side by side, with the
+4. Report a package-labelled price ladder for the exact date (same-package
+   comparisons only; never compare a headline for one package against the
+   price of a larger package), with the
    caveat that final prices and availability may change on Klook. Stop there
    unless the owner picks an option and approves booking/payment.
 
@@ -51,10 +54,12 @@ Swap city, dates, currency and vibe (food, night, family, budget) to reuse.
   e.g. [The Peak Tram Ticket in Hong Kong](https://www.klook.com/en-US/activity/765-peak-tram-sky-terrace-hongkong/)
   from HK$82 (4.6 stars, 42.5K+ reviews, instant), Ngong Ping 360 from
   HK$164, Ocean Park from HK$190, Hong Kong Disneyland from HK$567.
-- Deep check on Peak Tram: 19 bookable packages. "Round-trip Peak Tram +
-  Sky Terrace 428 (fixed date)" shows from HK$146; for Sun 20 Dec 2026 it
-  was available, adult HK$159 (child/senior HK$105). Headline HK$82 ≠ your
-  date/package price — the exact trap this skill exists to catch.
+- Deep check on Peak Tram, Sun 20 Dec 2026, adult: one-way HK$82 (exactly
+  the search headline — it was correct, for that package); round-trip
+  HK$116; round-trip + Sky Terrace 428 HK$159 and HK$160 (duplicate adult
+  rows); Sky Terrace alone HK$71. Lesson: label the package. Comparing
+  HK$82 one-way against HK$159 round-trip+terrace as "headline was wrong"
+  is misleading — self-check caught this in the first Day 2 draft.
 - `get_play_info` added creator-useful context: high crowd risk at peak
   times, high weather sensitivity for the outdoor Sky Terrace.
 - Nothing was booked, ordered, or paid. No order tools were called.
