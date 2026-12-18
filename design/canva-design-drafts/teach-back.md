@@ -1,5 +1,8 @@
 # Day 1 — Canva: teach-back pack (draft, not published)
 
+**Audience:** creators learning how to use Muse to improve their everyday work.
+**Redo cover (2026-12-18):** "Creators: stop designing from scratch." — private Canva draft https://canva.link/uba2pvqv57c8cs2, preview `2026-12-18-canva-day1-redo-preview.png`. First generic draft was rejected by XT for unclear audience.
+
 **Format:** Instagram carousel (primary) + 35s reel script + Threads post.
 **Demo draft:** private Canva training draft, 1080 x 1350 portrait post —
 "I taught my AI one tool today. Day 1 — Canva." Preview saved beside this file

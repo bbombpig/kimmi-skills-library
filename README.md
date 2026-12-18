@@ -1,6 +1,9 @@
 # Kimmi Skills Library
 
 One MCP/feature a day, turned into a reusable skill others can learn from.
+
+**Audience:** creators learning how to use Muse to improve their everyday work.
+Every demo and teach-back is made for them first: a real creator workflow, an exact prompt to copy, proof, and limits.
 Started 2026-12-18. Day 1: Canva (design).
 
 ## How it works
