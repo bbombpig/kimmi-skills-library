@@ -83,3 +83,8 @@ Tomorrow: the next tool. What should she learn?
 ## CTA
 
 Follow One MCP a Day. Comment the tool Kimmi should learn next.
+
+## 5-slide carousel draft (2026-12-18)
+Cover -> Problem -> What Muse does -> End product -> CTA.
+Private Canva draft: https://canva.link/2c1yb87vs9f8uxp (5 slides, 1080x1350, wording verified).
+Structure rule XT set: every teach-back must clearly state the problem, what Muse can do, and give the end product.
