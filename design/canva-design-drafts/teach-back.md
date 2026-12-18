@@ -88,3 +88,10 @@ Follow One MCP a Day. Comment the tool Kimmi should learn next.
 Cover -> Problem -> What Muse does -> End product -> CTA.
 Private Canva draft: https://canva.link/2c1yb87vs9f8uxp (5 slides, 1080x1350, wording verified).
 Structure rule XT set: every teach-back must clearly state the problem, what Muse can do, and give the end product.
+
+## MCP identification fix (XT feedback 2026-12-18)
+Carousel did not clearly identify which MCP is being used. Fix wording:
+- Cover subtitle: "Day 1 MCP: Canva" (not just "Muse + Canva")
+- Slide 3 label: "WHAT MUSE DOES — VIA THE CANVA MCP"
+- One plain line for creators: "MCP = the connector that lets Muse use Canva directly from chat."
+Rule for every day: name the MCP explicitly on the cover and in the workflow slide.
