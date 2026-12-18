@@ -30,6 +30,6 @@ Started 2026-12-18. Day 1: Canva (design).
 ## Index
 | Day | Date | Skill | Category | Status |
 |---|---|---|---|---|
-| 1 | 2026-12-18 | Canva | design | training today ~10:44 HKT |
+| 1 | 2026-12-18 | [Canva design drafts](design/canva-design-drafts/SKILL.md) | design | trained — demo draft created and verified, teach-back drafted, not published |
 
 Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.
