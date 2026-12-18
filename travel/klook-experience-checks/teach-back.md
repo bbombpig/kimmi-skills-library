@@ -2,90 +2,86 @@
 
 **Audience:** creators learning how to use Muse to improve their everyday work.
 **MCP named clearly:** Day 2 MCP: Klook — the connector that lets Muse
-search Klook and check package prices/availability for a specific date,
+search Klook experiences and check packages, prices and date availability
 directly from chat.
 
-**Format:** screen-record reel (primary) + 5-slide carousel + Threads post.
-Why this format: Klook's value is a number changing on screen — headline
-price vs date-checked price. That proof reads in 3 seconds on video and as a
-before/after slide; a talking-head alone can't show it.
+## Creator workflow / problem (researched, not invented)
 
-## Hook
+Travel creators curate bookable recommendations — Klook's Kreator Shops
+now hold a creator's full slate in one storefront link instead of a
+separate affiliate link per post — but listings change, sell out and go
+stale, so an outdated shop quietly kills trust and the bookings (and
+commission) that come with it.
 
-I taught my AI one tool today. Day 2: the Klook MCP.
-It showed me why package names matter more than headline prices.
+Creators do not fix this by posting prices. Prices change. The everyday
+work is keeping the picks behind the content current and bookable.
 
-## Problem
-
-Creators post "Peak Tram from HK$82!" without saying what that includes.
-HK$82 is one-way, adult, on 20 Dec — correct, but not the round-trip +
-Sky Terrace package most visitors want. Post the headline without the
-package and your audience finds a different number and feels misled.
+Research checked 2026-12-18: Klook rolled upgraded Kreator Shops out to
+30,000+ Kreators across 88 markets; one link holds attractions, tours,
+hotels, F&B and transport picks, replacing a separate affiliate link per
+post. Klook's Travel Pulse 2026 says four in five travellers have booked
+an experience because a creator recommended it.
+Sources: https://www.channelnewsasia.com/media-release/klook-takes-creator-commerce-beyond-influence-kreator-shops-6353726
+and the Day 2 research note beside this file.
 
 ## What Muse does — via the Klook MCP
 
-1. **Search** — city, dates, currency, vibe. Shortlist for filming, not
-   just popularity.
-2. **Open the package** — 19 Peak Tram packages, crowd + weather notes.
-3. **Check your exact date, same package** — Sun 20 Dec: one-way adult
-   HK$82 (matches headline); round-trip HK$116; round-trip + Sky Terrace
-   428 HK$159/HK$160 (duplicate adult rows — surface, do not guess).
-   Different packages, different prices. Muse books nothing.
+Muse as your shop manager, in one chat:
+
+1. **Audit the picks** — search each recommendation by city/category and
+   confirm it still exists on Klook, with its current link.
+2. **Check the details that go stale** — open packages, check availability
+   and inclusions for upcoming dates, flag sold-out or changed listings.
+3. **Organise around a trip, not the whole catalog** — group picks the way
+   a follower travels (one city, one weekend), draft who-it-suits notes,
+   and flag what to remove or replace. Muse never substitutes silently,
+   and books nothing without your approval.
 
 ## Exact prompt to copy
 
-> Muse, use the Klook MCP: find Instagrammable attractions in Hong Kong for
-> this weekend (19–20 Dec), prices in HKD. Shortlist the best 5 for filming,
-> then open the top pick and check the actual package price and availability
-> for Sunday 20 Dec. Show me which package each price belongs to, checked for that date.
-> Don't book anything — I approve before any order or payment.
+> Muse, use the Klook MCP to audit my Hong Kong picks for this weekend
+> (19–20 Dec): search each one, open its packages, and check availability
+> for Sunday 20 Dec. Flag anything sold out, changed or duplicated, give
+> me the current Klook link for each pick, and tell me what to remove or
+> replace in my shop. Don't book anything — I approve before any order
+> or payment.
+
+Swap in your city, dates and pick list to reuse weekly.
 
 ## End product (2026-12-18, actually tested)
 
-A package-labelled price ladder for Sun 20 Dec, ready to post honestly:
-one-way adult HK$82; round-trip adult HK$116; round-trip + Sky Terrace 428
-adult HK$159/HK$160 (duplicate rows in Klook data); Sky Terrace alone HK$71.
-Search headlines for other options (not date-checked): Ngong Ping 360 from
-HK$164, Ocean Park from HK$190, Disneyland from HK$567. Nothing booked.
-Final prices and availability may change on Klook.
+A checked Hong Kong shortlist ready for a shop / link-in-bio, with links:
+Peak Tram (packages date-checked for Sun 20 Dec 2026), Ngong Ping 360,
+Hong Kong Disneyland, and Eaton HK Buffet | The Astor. Prices were
+checked for planning only, not for posting; final prices and availability
+may change on Klook. Nothing was booked, ordered or paid.
 
-## Carousel outline (5 slides)
+Honest limits of this demo: Muse did not log into or edit an actual
+Kreator Shop — that step is untested. Transport/eSIM searches returned
+unrelated attractions, so no picks were invented there. One package check
+returned duplicate adult rows (HK$159 / HK$160) — surfaced, not guessed.
 
-1. Cover: "Creators: don't post the headline price." / Day 2 MCP: Klook.
-2. Problem: "from HK$82" is one-way only — package not stated.
-3. What Muse does — via the Klook MCP: search → package → exact-date check.
-4. End product: price ladder by package for Sun 20 Dec, labelled.
-5. Limits + CTA: prices can change, Muse books nothing without approval.
-   "Day 3 tomorrow — which tool should she learn?"
+## Format (planned for this story, 3 slides)
 
-## Reel script (30–40s, screen-record)
+1. Hook + problem: "Your recommendations go stale. Your shop shouldn't."
+   / Day 2 MCP: Klook
+2. What Muse does + end product: audit picks → check dates/packages →
+   flag remove/replace, with the checked Hong Kong shortlist as proof
+3. Lesson + CTA: "Creators don't post prices. They keep picks bookable."
+   Comment the city Muse should audit next.
 
-- 0–3s: "Day 2 of teaching my AI one tool a day: the Klook MCP."
-- 3–12s: "Peak Tram from HK$82 — sounds like a deal. But what does it include?"
-- 12–25s: "Muse checked Sunday by package: one-way HK$82, round-trip
-  HK$116, round-trip plus Sky Terrace HK$159. Same attraction, three prices."
-- 25–35s: "She also flagged peak-time queues and weather risk — so I film
-  early. And she books nothing until I approve."
-- 35–40s: "One MCP a day. Tomorrow: the next tool."
-
-## Threads / X post
-
-Day 2 of teaching my AI one tool a day: the Klook MCP.
-
-Peak Tram "from HK$82" is one-way. Round-trip is HK$116, with Sky Terrace
-HK$159 on Sunday. Creators: label the package, not just the headline.
-
-She books nothing without my approval. Tomorrow: the next tool.
+Why 3, not 5: cover and problem are one beat here, and the end product
+is the proof of the workflow, so separate slides would repeat themselves.
 
 ## Limits & guardrails
 
-- Prices as returned at check time; final prices/availability may change.
-  Never call them live/real-time or "cheapest" market-wide.
-- Some packages show no from-price until the date check; duplicate
-  ticket rows can appear — surface, don't guess.
-- Booking/payment exists in the MCP but stays off until the creator picks
-  an option and approves. No card details in chat, ever.
+- Prices/availability are as returned at check time; never call them
+  live/real-time or "cheapest" market-wide.
+- Booking/payment exists in the MCP but stays off until the creator
+  picks an option and approves. No card details in chat, ever.
+- Affiliate disclosure still applies to shop links — Muse drafting the
+  shortlist does not remove that obligation.
 
 ## CTA
 
-Follow One MCP a Day. Comment the city Muse should price-check next.
+Follow One MCP a Day. Comment the city Muse should audit next.

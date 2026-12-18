@@ -1,6 +1,6 @@
 ---
 name: klook_experience_checks
-description: Use the Klook MCP via Muse to turn a creator's "what should I film/book in this city?" into a checked shortlist — search experiences, open package details, and verify the price and availability for a specific date before posting a deal or booking. Search/check only unless the owner explicitly approves a booking and payment.
+description: Use the Klook MCP via Muse to audit a creator's bookable recommendations (e.g. a Klook Kreator Shop / link-in-bio shortlist) — search each pick, open package details, check availability for upcoming dates, and flag sold-out, changed or duplicated listings to remove or replace. Search/check only unless the owner explicitly approves a booking and payment.
 ---
 
 # Klook experience checks for creators
@@ -13,38 +13,44 @@ a payment link.
 
 ## Creator problem
 
-Travel creators post deals from headline prices without naming the package.
-A "from" price usually belongs to the smallest package (e.g. one-way, no
-extras) — post it as if it were the full experience and your audience finds
-a different number at checkout. The fix is a package-labelled price ladder
-for the exact date, not a headline-vs-bigger-package comparison.
+Travel creators curate bookable recommendations — Klook's Kreator Shops
+hold a creator's full slate in one storefront link instead of a separate
+affiliate link per post — but listings change, sell out and go stale, so
+an outdated shop quietly kills trust and bookings. Creators do not fix
+this by posting prices; prices change. The everyday work is keeping the
+picks behind the content current and bookable. (Researched 2026-12-18;
+see teach-back sources. Earlier Day 2 drafts invented a price-posting
+use case — corrected after XT's feedback.)
 
 ## Exact prompt to copy
 
-> Muse, use the Klook MCP: find Instagrammable attractions in Hong Kong for
-> this weekend (19–20 Dec), prices in HKD. Shortlist the best 5 for filming,
-> then open the top pick and check the actual package price and availability
-> for Sunday 20 Dec. Show me which package each price belongs to, checked for that date.
-> Don't book anything — I approve before any order or payment.
+> Muse, use the Klook MCP to audit my Hong Kong picks for this weekend
+> (19–20 Dec): search each one, open its packages, and check availability
+> for Sunday 20 Dec. Flag anything sold out, changed or duplicated, give
+> me the current Klook link for each pick, and tell me what to remove or
+> replace in my shop. Don't book anything — I approve before any order
+> or payment.
 
-Swap city, dates, currency and vibe (food, night, family, budget) to reuse.
+Swap in your city, dates and pick list to reuse weekly.
 
 ## Steps Muse takes
 
-1. Verify the Klook connection (`status`), then `search_ttd_products` with
-   destination, dates, currency and category. Keep results identifiable:
-   title linked to its Klook page.
-2. Shortlist for the creator's angle (filming value, rating, bookings,
-   instant confirmation) — compare only within the returned Klook results;
-   never claim "cheapest" or "best" market-wide.
-3. Open the top pick: `get_play_info` for package overview/crowd/weather
-   notes, then `ttd_get_booking_options` — first packages, then the chosen
-   package + exact date for timeslots and per-person prices.
-4. Report a package-labelled price ladder for the exact date (same-package
-   comparisons only; never compare a headline for one package against the
-   price of a larger package), with the
-   caveat that final prices and availability may change on Klook. Stop there
-   unless the owner picks an option and approves booking/payment.
+1. Verify the Klook connection (`status`), then `search_ttd_products` for
+   each pick (destination, dates, currency, category). Keep results
+   identifiable: title linked to its current Klook page. If a search
+   returns unrelated results (seen for transport/eSIM), say so — never
+   invent a pick.
+2. Open each pick: `get_play_info` for package overview/crowd/weather
+   notes, then `ttd_get_booking_options` — packages first, then the
+   chosen package + exact date for availability and per-person prices
+   (for planning/audit only, not for posting).
+3. Report keep / remove / replace per pick, organised around a trip
+   rather than the whole catalog, with who-it-suits notes. Same-package
+   comparisons only; never compare a headline for one package against a
+   larger package. Surface duplicates and uncertainty, never substitute
+   silently. Stop there unless the owner picks an option and approves
+   booking/payment. Editing an actual Kreator Shop is untested — the
+   tested end product is the checked shortlist/audit.
 
 ## Demo proof (2026-12-18, actually tested)
 
