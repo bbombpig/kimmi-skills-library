@@ -4,7 +4,7 @@ One MCP/feature a day, turned into a reusable skill others can learn from.
 
 **Audience:** creators learning how to use Muse to improve their everyday work.
 Every demo and teach-back is made for them first: a real creator workflow, an exact prompt to copy, proof, and limits.
-Started 2026-12-18. Day 1: Canva (design).
+Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel).
 
 ## How it works
 - Each day Kimmi trains on one connected MCP/feature, runs a real demo, and writes it up as a skill.
@@ -34,5 +34,6 @@ Started 2026-12-18. Day 1: Canva (design).
 | Day | Date | Skill | Category | Status |
 |---|---|---|---|---|
 | 1 | 2026-12-18 | [Canva design drafts](design/canva-design-drafts/SKILL.md) | design | trained — demo draft created and verified, teach-back drafted, not published |
+| 2 | 2026-12-18 | [Klook experience checks](travel/klook-experience-checks/SKILL.md) | travel | trained — search + date-checked price proof, teach-back drafted, not published |
 
 Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.
