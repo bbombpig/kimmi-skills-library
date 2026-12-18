@@ -1,1 +1,35 @@
-# kimmi-skills-library
+# Kimmi Skills Library
+
+One MCP/feature a day, turned into a reusable skill others can learn from.
+Started 2026-12-18. Day 1: Canva (design).
+
+## How it works
+- Each day Kimmi trains on one connected MCP/feature, runs a real demo, and writes it up as a skill.
+- Canonical usable skill: `~/workspace/custom-skills/<skill-name>/SKILL.md` (Kimmi can actually run these).
+- This library is the categorized, shareable mirror: one folder per category, each skill with its teach-back pack.
+- Drafts only until XT approves publishing. No secrets, tokens, private chats, or personal data in any skill.
+
+## Categories
+- `design/` — Canva, Figma
+- `travel/` — Klook, bookings, itineraries
+- `social/` — Instagram, Threads, Facebook
+- `messaging/` — Messenger, Instagram Messages, Muse Mail
+- `productivity/` — Notion, Master OS, scheduling
+- `business/` — personal brand, creator playbooks, fintech research
+- `finance/` — payments, pricing checks
+- `media/` — reel editing, images, video
+
+## Skill template (every entry)
+1. What it does / when to use it
+2. Exact prompt to copy
+3. Steps Kimmi takes
+4. Demo proof (what was actually tested, date)
+5. Limits & guardrails (approval, payment, login, privacy)
+6. Teach-back: hook, 3-step demo, CTA
+
+## Index
+| Day | Date | Skill | Category | Status |
+|---|---|---|---|---|
+| 1 | 2026-12-18 | Canva | design | training today ~10:44 HKT |
+
+Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.
