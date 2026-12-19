@@ -4,7 +4,7 @@ One MCP/feature a day, turned into a reusable skill others can learn from.
 
 **Audience:** creators learning how to use Muse to improve their everyday work.
 Every demo and teach-back is made for them first: a real creator workflow, an exact prompt to copy, proof, and limits.
-Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design).
+Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social).
 
 ## How it works
 - Each day Kimmi trains on one connected MCP/feature, runs a real demo, and writes it up as a skill.
@@ -35,6 +35,8 @@ Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messeng
 |---|---|---|---|---|
 | 1 | 2026-12-18 | [Canva design drafts](design/canva-design-drafts/SKILL.md) | design | trained — demo draft created and verified, teach-back drafted, not published |
 | 2 | 2026-12-18 | [Klook experience checks](travel/klook-experience-checks/SKILL.md) | travel | trained — search + date-checked price proof, teach-back drafted, not published |
-
-Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.| 3 | 2026-12-19 | [Messenger inbox triage](messaging/messenger-inbox-triage/SKILL.md) | messaging | trained — read-only triage proof, synthetic teach-back, not published |
+| 3 | 2026-12-19 | [Messenger inbox triage](messaging/messenger-inbox-triage/SKILL.md) | messaging | trained — read-only triage proof, synthetic teach-back, not published |
 | 4 | 2026-12-19 | [Figma creator pipeline](design/figma-creator-pipeline/SKILL.md) | design | trained — FigJam board created and verified by read-back, teach-back drafted, not published |
+| 5 | 2026-12-19 | [Instagram insights decisions](social/instagram-insights-decisions/SKILL.md) | social | trained — read-only insights review vs own median, synthetic teach-back, not published |
+
+Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.
