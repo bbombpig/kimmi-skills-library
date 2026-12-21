@@ -4,7 +4,7 @@ One MCP/feature a day, turned into a reusable skill others can learn from.
 
 **Audience:** creators learning how to use Muse to improve their everyday work.
 Every demo and teach-back is made for them first: a real creator workflow, an exact prompt to copy, proof, and limits.
-Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social). Day 6: Instagram Messages (messaging).
+Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social). Day 6: Instagram Messages (messaging). Day 7: Facebook (social). Day 8: Threads (social).
 
 ## How it works
 - Each day Kimmi trains on one connected MCP/feature, runs a real demo, and writes it up as a skill.
@@ -39,5 +39,7 @@ Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messeng
 | 4 | 2026-12-19 | [Figma creator pipeline](design/figma-creator-pipeline/SKILL.md) | design | trained — FigJam board created and verified by read-back, teach-back drafted, not published |
 | 5 | 2026-12-19 | [Instagram insights decisions](social/instagram-insights-decisions/SKILL.md) | social | trained — read-only insights review vs own median, synthetic teach-back, not published |
 | 6 | 2026-12-20 | [Instagram Messages brand pipeline](messaging/instagram-messages-brand-pipeline/SKILL.md) | messaging | trained — read-only requests pitch sweep, private pipeline, synthetic teach-back, not published |
+| 7 | 2026-12-21 | [Facebook comment triage](social/facebook-comment-triage/SKILL.md) | social | trained — read-only own-post comment sweep, private answer-first queue, synthetic teach-back, not published |
+| 8 | 2026-12-21 | [Threads opportunity queue](social/threads-opportunity-queue/SKILL.md) | social | trained — read-only Recent-search collab-call sweep, private worth-replying queue, synthetic teach-back, not published |
 
 Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.
