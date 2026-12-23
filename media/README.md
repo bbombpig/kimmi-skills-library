@@ -1,3 +1,4 @@
 # media
 
-- [ElevenLabs voiceover fixes](elevenlabs-voiceover-fixes/SKILL.md) — Day 11, 2026-12-23: cast one consistent voice, section the script, price with estimate_only, regenerate only the changed line.
+- [ElevenLabs voiceover fixes](elevenlabs-voiceover-fixes/SKILL.md) — Day 11, trained 2026-12-23 (casting + estimate-first section pricing)
+- [ElevenLabs creator voiceover](elevenlabs-creator-voiceover/SKILL.md) — Day 11 merged proof 2026-12-23 (Kai Tak voice + reel render)
