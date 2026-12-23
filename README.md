@@ -4,7 +4,7 @@ One MCP/feature a day, turned into a reusable skill others can learn from.
 
 **Audience:** creators learning how to use Muse to improve their everyday work.
 Every demo and teach-back is made for them first: a real creator workflow, an exact prompt to copy, proof, and limits.
-Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social). Day 6: Instagram Messages (messaging). Day 7: Facebook (social). Day 8: Threads (social). Day 9: Muse Mail (messaging). Day 10: GitHub (productivity).
+Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social). Day 6: Instagram Messages (messaging). Day 7: Facebook (social). Day 8: Threads (social). Day 9: Muse Mail (messaging). Day 10: GitHub (productivity). Day 11: ElevenLabs (media).
 
 ## How it works
 - Each day Kimmi trains on one connected MCP/feature, runs a real demo, and writes it up as a skill.
@@ -45,3 +45,4 @@ Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messeng
 
 Pre-existing custom skills (before this library): `reference_reel_editing`, `scheduling_paid_appointment_payment`.
 | 10 | 2026-12-22 | [GitHub creator library](productivity/github-creator-library/SKILL.md) | productivity | trained — live repo audit + verified push, teach-back drafted, not published |
+| 11 | 2026-12-23 | [ElevenLabs voiceover fixes](media/elevenlabs-voiceover-fixes/SKILL.md) | media | trained — live voice casting + estimate_only section pricing, nothing generated/charged, teach-back drafted, not published |
