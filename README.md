@@ -4,7 +4,7 @@ One MCP/feature a day, turned into a reusable skill others can learn from.
 
 **Audience:** creators learning how to use Muse to improve their everyday work.
 Every demo and teach-back is made for them first: a real creator workflow, an exact prompt to copy, proof, and limits.
-Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social). Day 6: Instagram Messages (messaging). Day 7: Facebook (social). Day 8: Threads (social). Day 9: Muse Mail (messaging). Day 10: GitHub (productivity). Day 11: ElevenLabs (media). Day 11: ElevenLabs (media).
+Started 2026-12-18. Day 1: Canva (design). Day 2: Klook (travel). Day 3: Messenger (messaging). Day 4: Figma (design). Day 5: Instagram (social). Day 6: Instagram Messages (messaging). Day 7: Facebook (social). Day 8: Threads (social). Day 9: Muse Mail (messaging). Day 10: GitHub (productivity). Day 11: ElevenLabs (media). Day 12: Runway (media). Day 13: Meta AI (productivity).
 
 ## How it works
 - Each day Kimmi trains on one connected MCP/feature, runs a real demo, and writes it up as a skill.
@@ -47,3 +47,5 @@ Pre-existing custom skills (before this library): `reference_reel_editing`, `sch
 | 10 | 2026-12-22 | [GitHub creator library](productivity/github-creator-library/SKILL.md) | productivity | trained — live repo audit + verified push, teach-back drafted, not published |
 | 11 | 2026-12-23 | [ElevenLabs voiceover fixes](media/elevenlabs-voiceover-fixes/SKILL.md) | media | trained — live voice casting + estimate_only section pricing, nothing generated/charged, teach-back drafted, not published |
 | 11 | 2026-12-23 | [ElevenLabs creator voiceover](media/elevenlabs-creator-voiceover/SKILL.md) | media | trained — real Kai Tak reel voice + render proof, teach-back drafted, not published |
+| 12 | 2026-12-24 | [Runway motion beats](media/runway-motion-beats/SKILL.md) | media | trained — live access check (Free plan, no video models), diagram beat + ffmpeg fallback made, generation priced not run, teach-back drafted, not published |
+| 13 | 2026-12-25 | [Meta AI idea recall](productivity/meta-ai-idea-recall/SKILL.md) | productivity | trained — live archive audit (connected/synced, 0 chats), seed test + Gate 1 recall check filed, teach-back drafted, not published |
